@@ -1,0 +1,304 @@
+*{
+    margin:0;
+    padding:0;
+}
+.header{
+    min-height: 100vh;
+    width:100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(emeralsphoto.jpg);
+    background-position: center;
+    background-size: cover;
+    /* position: relative; */
+}
+nav{
+    display: flex;
+  
+    justify-content:space-between ;
+  
+    align-items:center;
+}
+nav img{
+    width: 150px;
+    margin-top: 2%;
+}
+.nav-links{
+    flex:1;
+    text-align: right;
+}
+.nav-links ul li{
+    list-style:none;
+    display:inline-block;
+    padding:8px 12px;
+    /* position: relative; */
+}
+.nav-links ul a{
+  color:#c82929;
+  text-decoration: none;
+  font-size: 20px;   
+}
+.nav-links ul li::after{
+   content:'';
+    width:0%;
+    height:2px;
+    background:beige;
+    display:block;
+    margin:auto;
+    transition:0.5s;
+}
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+.text-box{
+    width:90%;
+    
+    color:white;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+.text-box h1{
+    font-size: 60px;
+}
+@media(max-width:400px){
+    .text-box h1{
+        font-size:20px;
+    }
+    .nav-links{
+        position:absolute;
+        background-color: #f44336;
+        height:100vh;
+        width:200px;
+        top:0;
+        right:0;
+        text-align: left;
+
+    }
+}
+
+.us{
+    width:80%;
+    margin:auto;
+    text-align: center;
+    padding-top:100px;
+}
+h1{
+    font-size:30px;
+    font-weight:600;
+}
+p{
+    color:#777;
+    font-size: 14px;
+    font-weight: 300;
+    line-height:22px;
+    padding:10px;
+}
+.row{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+
+}
+.course-col{
+    flex-basis:31% ;
+    border-radius: 10px;
+    margin-bottom:5%;
+    width:40%;
+    height:40%;
+    padding:20px 5px;
+    box-sizing: border-box;
+}
+.course-col img{
+    position: relative;
+    height: auto;
+  
+}
+h3{
+    text-align:center;
+    font-weight:600;
+    margin:10px 0;
+}
+.campus{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding-top: 50px;;
+}
+.campus-col{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position:relative;
+    overflow: hidden;
+    height: 600px;
+    width: 600px;
+
+}
+.campus-col img{
+    
+    width: 100%;
+    /* top: 100%;
+    right:10%; */
+   
+}
+.imgs{
+    height: 400px;
+    width: 400px;
+}
+.layer{
+    background:transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top:0;
+    left:0;
+    transition: 0.5s;
+}
+.layer:hover{
+    background:rgba(243, 211, 170) ;
+}
+
+.row1{
+    padding-top: 10%;
+   
+    background-color: rgb(28, 28, 79);
+    color:rgb(216, 216, 232);
+}
+.row p{
+    line-height: 2px;
+}
+.form-conatiner{ 
+    background: #eee;
+    width:100%;
+    margin:50px auto 0;
+    padding:10px;
+    display: flex;
+    
+}
+/* .container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+  } */
+
+.conatiner2{
+    background-color: rgb(35, 35, 108);
+    color:white
+}
+/* form {
+    max-width: 400px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  input[type="text"],
+  input[type="email"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  input[type="submit"]:hover {
+    background-color: #45a049;
+  } */
+.footer {
+    background-color: #1a237e; /* Dark blue background color */
+    color: #fff; /* White text color */
+    margin-top: 20px;
+     padding-top: 20px; 
+    text-align: center;
+    position: relative;  
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.footer-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-column a {
+    color: #fff;
+    text-decoration: none;
+    margin: 5px 0;
+    display: block;
+}
+.main{
+    min-height: 100vh;
+    width:100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(emeralsphoto.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.conatiner3{
+    /* width: 100%;
+    height:100vh;
+    background-color: #1a237e;
+    display:flex;
+    justify-content: center;
+    align-items: center; */
+    min-height: 100vh;
+    width:100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(emeralsphoto.jpg);
+    background-position: center;
+    background-size: cover;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-box{
+    width: 90%;
+    max-width:900px;
+    min-width:350px;
+   padding: 55px; 
+   background-color: white;
+  text-align: center;
+   border-radius: 10px;
+}
+.form-box .underline{
+    width:30px;
+    height: 4px;
+    background: green;
+    margin:10px auto 20px;
+    border-radius: 5px;
+}
+.input-field{
+    background: #eaeaea;
+    margin:15px 0;
+    border-radius:10px;
+    display:flex;
+    align-items: center;
+}
+.input-field input{
+    width:100%;
+    background: transparent;
+    border: 0;
+    outline:0;
+    padding: 18px 15px;
+}
+.input-field i{
+    margin-left: 15px;
+    color:#999;
+}
+table .edit{
+    background-color: #1a237e;
+}

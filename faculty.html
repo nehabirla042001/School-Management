@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+      
+        .header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background-color: #fff; 
+            border-bottom: 1px solid #ccc;
+        }
+
+    
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 50px;
+            padding: 50px;
+        }
+        .grid-item {
+            border: none;
+            padding: 20px;
+            text-align: center;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        
+        .grid-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .grid-item img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+        .grid-item h2 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    
+    <nav style="background-color:rgb(216, 230, 235);">
+        <a href="index.html"><img src="logo2.png"></a>
+        <div class="nav-links">
+            <ul>
+                <li> <a href="index.html">Home</a></li>
+                <li> <a href="addmission.html">Admission</a></li>
+                <li> <a href="faculty.html">Faculty</a></li>
+                <li> <a href="carousel.html">Carousal</a></li>
+                <li> <a href="signup.html">Sign Up  </a></li>
+
+            </ul>
+        </div>
+     </nav>
+   
+    <h1 style="text-align: center; margin-top: 2%;">Our Team</h1>
+    <div class="grid-container">
+        <!-- Box 1 -->
+        <div class="grid-item">
+            <img src="principal1.jpg" alt="Image 1">
+            <h2>Box 1</h2>
+            <p>Information about Box 1</p>
+        </div>
+        <!-- Box 2 -->
+        <div class="grid-item">
+            <img src="princi2.jpg" alt="Image 2">
+            <h2>Box 2</h2>
+            <p>Information about Box 2</p>
+        </div>
+        <!-- Box 3 -->
+        <div class="grid-item">
+            <img src="prici3.jpg" alt="Image 3" height="200" width="200">
+            <h2>Box 3</h2>
+            <p>Information about Box 3</p>
+        </div>
+        <!-- Box 4 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 4">
+            <h2>Box 4</h2>
+            <p>Information about Box 4</p>
+        </div>
+        <!-- Box 5 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 5">
+            <h2>Box 5</h2>
+            <p>Information about Box 5</p>
+        </div>
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 6">
+            <h2>Box 1</h2>
+            <p>Information about Box 6</p>
+        </div>
+        <!-- Box 7 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 7">
+            <h2>Box 2</h2>
+            <p>Information about Box 7</p>
+        </div>
+        <!-- Box 8 -->
+        <div class="grid-item">
+            <img src="images/male.jpg" alt="Image 3" height="180" width="180">
+            <h2>Box 8</h2>
+            <p>Information about Box 8</p>
+        </div>
+        <!-- Box 9 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 9">
+            <h2>Box 9</h2>
+            <p>Information about Box 9</p>
+        </div>
+        <!-- Box 5 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 10">
+            <h2>Box 10</h2>
+            <p>Information about Box 10</p>
+        </div>
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 11">
+            <h2>Box 11</h2>
+            <p>Information about Box 11</p>
+        </div>
+        <!-- Box 12 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 12">
+            <h2>Box 2</h2>
+            <p>Information about Box 12</p>
+        </div>
+        <!-- Box 13 -->
+        <div class="grid-item">
+            <img src="images/male.jpg" alt="Image 13" height="180" width="180">
+            <h2>Box 13</h2>
+            <p>Information about Box 13</p>
+        </div>
+        <!-- Box 14 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 14">
+            <h2>Box 14</h2>
+            <p>Information about Box 14</p>
+        </div>
+        <!-- Box 15 -->
+        <div class="grid-item">
+            <img src="images/female.jpg" alt="Image 15">
+            <h2>Box 15</h2>
+            <p>Information about Box 15</p>
+        </div>
+      
+    </div>
+
+    <!-- JavaScript for toggling dark mode -->
+    <script>
+        const body = document.querySelector('body');
+        // Toggle dark mode function
+        function toggleDarkMode() {
+            body.classList.toggle('dark-mode');
+        }
+    </script>
+   <footer class="footer">
+    <div class="footer-column">
+      <image src="logo2.png"></image>
+  </div>
+  <div class="footer-column">
+    <h3>Admission</h3>
+    <a href="addmission.html">Admission Form</a>
+    <a href="addmission.html">Admission Requirements</a>
+    <a href="addmission.html">Apply Now</a>
+</div>
+<div class="footer-column">
+    <h3>Faculty</h3>
+    <a href="faculty.html">Faculty Directory</a>
+    <a href="faculty.html">Academic Departments</a>
+    <a href="faculty.html">Research</a>
+</div>
+<div class="footer-column">
+    <h3>Pages</h3>
+    <a href="index.html">About Us</a>
+    <a href="index.html">Contact Us</a>
+    <a href="index.html">FAQs</a>
+</div>
+  </footer>
+  
+  
+</body>
+</html>
